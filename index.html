@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Talha's Website - Home</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+        <div class="brand">
+        <div class="logo" aria-hidden="true"></div>
+        <div>Talhs' Website</div>
+      </div>
+      <nav class="menu" aria-label="Primary">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="hero">
+    <div class="container hero-grid">
+      <section>
+        <h1 class="h1">Build something awesome with a clean design.</h1>
+        <p class="lead">
+          A simple homepage + contact page layout using external CSS. Fast, responsive, and ready to customize.
+        </p>
+
+        <div class="cta-row">
+          <a class="btn btn-primary" href="contact.html">Contact Us</a>
+          <a class="btn btn-ghost" href="#features">View Features</a>
+        </div>
+
+        <div id="features" class="grid-3" style="margin-top:22px;">
+          <article class="card feature">
+            <div class="tag">Responsive</div>
+            <h3>Looks great on any device</h3>
+            <p>Built with flexible layouts and modern CSS.</p>
+          </article>
+          <article class="card feature">
+            <div class="tag" style="background:rgba(34,197,94,.18); border-color:rgba(34,197,94,.35);">Clean UI</div>
+            <h3>Simple & readable</h3>
+            <p>Consistent spacing, typography, and colors.</p>
+          </article>
+          <article class="card feature">
+            <div class="tag" style="background:rgba(255,255,255,.05); border-color:rgba(255,255,255,.18);">Reusable</div>
+            <h3>Shared CSS file</h3>
+            <p>Both pages use the same external stylesheet.</p>
+          </article>
+        </div>
+      </section>
+
+      <aside class="card">
+        <h3>Quick Info</h3>
+        <p style="margin-bottom:12px;">Replace this content with your own.</p>
+        <p style="margin-bottom:12px;">• Add your logo</p>
+        <p style="margin-bottom:12px;">• Update colors in <b>:root</b></p>
+        <p style="margin-bottom:12px;">• Edit contact details</p>
+        <p style="color: var(--muted); margin-top:14px;">
+          Tip: Open <b>contact.html</b> to see the contact form.
+        </p>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">© <span id="year"></span> MyWebsite. All rights reserved.</div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
+

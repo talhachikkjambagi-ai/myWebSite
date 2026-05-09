@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About Us - MyWebsite</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo" aria-hidden="true"></div>
+        <div>Talha's website</div>
+      </div>
+      <nav class="menu" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="about.html" aria-current="page">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page">
+    <div class="container">
+      <h1 class="page-title">About Us</h1>
+      <p class="page-subtitle">Learn more about our mission and what we do.</p>
+
+      <div class="contact-grid">
+        <section class="card">
+          <h3>Our Mission</h3>
+          <p style="color: var(--muted); margin-top: 8px;">
+            We help people create clean, modern web pages using simple HTML and external CSS.
+            This template includes a Home page, About page, and Contact page.
+          </p>
+
+          <div style="margin-top:16px; display:grid; gap:12px;">
+            <div class="card" style="padding:14px; background: rgba(255,255,255,.04);">
+              <div class="tag" style="margin-bottom:8px;">Design</div>
+              <p style="margin:0; color: var(--muted);">Clean layouts, readable typography, and responsive spacing.</p>
+            </div>
+            <div class="card" style="padding:14px; background: rgba(255,255,255,.04);">
+              <div class="tag" style="margin-bottom:8px; background:rgba(34,197,94,.18); border-color:rgba(34,197,94,.35);">Performance</div>
+              <p style="margin:0; color: var(--muted);">Lightweight pages that load fast.</p>
+            </div>
+            <div class="card" style="padding:14px; background: rgba(255,255,255,.04);">
+              <div class="tag" style="margin-bottom:8px;">Reuse</div>
+              <p style="margin:0; color: var(--muted);">All pages share the same <b>styles.css</b>.</p>
+            </div>
+          </div>
+        </section>
+
+        <aside class="card">
+          <h3>Quick Facts</h3>
+          <p style="color: var(--muted); margin-top: 8px;">
+            Replace these details with your own company information.
+          </p>
+
+          <div style="margin-top: 14px; display:grid; gap:10px;">
+            <div>
+              <div class="tag">Location</div>
+              <p style="margin: 8px 0 0; color: var(--muted);">City, Country</p>
+            </div>
+            <div>
+              <div class="tag" style="background:rgba(79,70,229,.12); border-color:rgba(79,70,229,.35);">Email</div>
+              <p style="margin: 8px 0 0; color: var(--muted);"><a href="mailto:info@example.com">info@example.com</a></p>
+            </div>
+            <div>
+              <div class="tag" style="background:rgba(34,197,94,.12); border-color:rgba(34,197,94,.35);">Support</div>
+              <p style="margin: 8px 0 0; color: var(--muted);">Mon–Fri (9am–5pm)</p>
+            </div>
+          </div>
+
+          <div class="cta-row" style="margin-top: 16px;">
+            <a class="btn btn-primary" href="contact.html">Get in Touch</a>
+            <a class="btn btn-ghost" href="index.html">Back to Home</a>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">© <span id="year"></span> MyWebsite. All rights reserved.</div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
+
